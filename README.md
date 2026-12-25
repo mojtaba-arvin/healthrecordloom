@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# HealthRecordLoom
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Reusable health interoperability components for longitudinal encounter, observation, medication, allergy, test, procedure, care-plan, and outcome timelines, with terminology mapping, FHIR adapters, and provenance.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Health software products often need to interpret longitudinal health information across different clinical events, terminology systems, and exchange formats. HealthRecordLoom documents a shared capability concept for organizing this information and preserving its context, provenance, and interoperability meaning.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The capability areas described here include:
+- Longitudinal context across encounters, observations, medications, allergies, tests, procedures, care plans, and outcomes.
+- Terminology mapping and traceable concept relationships.
+- FHIR-oriented interoperability adapters.
+- Provenance for the origin and transformation of health information.
+- Timeline views that preserve clinical and temporal context.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+This is a shared interoperability capability, not a standalone EHR or a central shared patient database by default. Its accountable owner, concrete consumers, stable contract, compatibility policy, and distribution form remain open for validation. No architecture or implementation decision is implied.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Capability overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not health-record product functionality.
 
 ## Why this exists
 
